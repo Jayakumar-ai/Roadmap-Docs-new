@@ -1636,11 +1636,11 @@
         "href": "/roadmaperp_28_1_ai/sales-order/application-control-sales"
       },
       {
-        "name": "Sales Area",
-        "slug": "sales-area",
-        "id": "salesOrderSalesArea",
-        "path": "sales-order/sales-area",
-        "href": "/roadmaperp_28_1_ai/sales-order/sales-area"
+        "name": "Sales Region",
+        "slug": "sales-region",
+        "id": "salesOrderSalesRegion",
+        "path": "sales-order/sales-region",
+        "href": "/roadmaperp_28_1_ai/sales-order/sales-region"
       },
       {
         "name": "Sub Territories",
@@ -1669,6 +1669,20 @@
         "id": "salesOrderCatalog",
         "path": "sales-order/catalog",
         "href": "/roadmaperp_28_1_ai/sales-order/catalog"
+      },
+      {
+        "name": "SO Ref Rule:",
+        "slug": "so-ref-rule",
+        "id": "salesOrderSoRefRule",
+        "path": "sales-order/so-ref-rule",
+        "href": "/roadmaperp_28_1_ai/sales-order/so-ref-rule"
+      },
+      {
+        "name": "Mobile prefix :",
+        "slug": "mobile-prefix",
+        "id": "salesOrderMobilePrefix",
+        "path": "sales-order/mobile-prefix",
+        "href": "/roadmaperp_28_1_ai/sales-order/mobile-prefix"
       },
       {
         "name": "Customer Items",
@@ -1727,6 +1741,13 @@
         "href": "/roadmaperp_28_1_ai/sales-order/open-labor-order"
       },
       {
+        "name": "Current Rate Contract",
+        "slug": "current-rate-contract-labor",
+        "id": "salesOrderCurrentRateContractLabor",
+        "path": "sales-order/current-rate-contract-labor",
+        "href": "/roadmaperp_28_1_ai/sales-order/current-rate-contract-labor"
+      },
+      {
         "name": "Open Labor Order Amendment",
         "slug": "open-labor-order-amendment",
         "id": "salesOrderOpenLaborOrderAmendment",
@@ -1755,25 +1776,11 @@
         "href": "/roadmaperp_28_1_ai/sales-order/sales-order-amendment"
       },
       {
-        "name": "Labor Order",
-        "slug": "labor-order",
-        "id": "salesOrderLaborOrder",
-        "path": "sales-order/labor-order",
-        "href": "/roadmaperp_28_1_ai/sales-order/labor-order"
-      },
-      {
-        "name": "Labor Order Amendment",
-        "slug": "labor-order-amendment",
-        "id": "salesOrderLaborOrderAmendment",
-        "path": "sales-order/labor-order-amendment",
-        "href": "/roadmaperp_28_1_ai/sales-order/labor-order-amendment"
-      },
-      {
-        "name": "Pro-forma Invoice",
-        "slug": "pro-forma-invoice",
+        "name": "Proforma Invoice",
+        "slug": "proforma-invoice",
         "id": "salesOrderProformaInvoice",
-        "path": "sales-order/pro-forma-invoice",
-        "href": "/roadmaperp_28_1_ai/sales-order/pro-forma-invoice"
+        "path": "sales-order/proforma-invoice",
+        "href": "/roadmaperp_28_1_ai/sales-order/proforma-invoice"
       },
       {
         "name": "Sales Invoice",
