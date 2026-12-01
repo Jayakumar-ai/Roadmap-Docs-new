@@ -1,0 +1,148 @@
+<div data-category="PP/ShopFloor" data-title="Bill of Materials" data-updated="November 30, 2026" data-contributors="RoadmapIT" data-breadcrumb="Home,PP/ShopFloor,Bill of Materials">
+  <div class="page-content">
+    <p>BOM is created by specifying the relationships among the various components in a hierarchical structure. BOM is a primary requirement for planning &amp; manufacturing, subcontracting modules and supports any number of levels. A parent item will have relationships with one or more component items and same components may be used in many different assemblies within manufacturing facility. This gives the flexibility needed to configure the items as per the customer requirement. BOM is linked with Roadmap MRP, Budgeting and Production Order to compute the material requirements for each item, which enables the planners to analyze the production process.</p>
+    <h2>Pre-Requisites</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Item(s) like Finished Good (FG), Sub-Assembly (SA), and Raw Materials (RM) should be created with appropriate configurations.</li>
+      <li class="mouse-icon">Routing details should be created by Process, Work Center, and Resources...etc.</li>
+    </ul>
+    <h5>Navigation path</h5>
+    <p class="fs-6">Production Planning &amp; Shop Floor\ Transaction\Bill of Materials</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-1.webp" alt="Bill of Materials 1" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Find screen is used to display the list of Bill of Materials with the relevant details and its status</li>
+      <li class="mouse-icon">Click on Search to filter all the records.</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-bill-of-materials-2.webp" alt="Bill of Materials 2" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">User can filter the respective documents by entering the search parameters at the header.</li>
+      <li class="mouse-icon">On clicking search button, system displays the results relevant to the search parameters entered.</li>
+    </ul>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Using <img src="../assets/img/prod-28-1-icon-clear.webp" alt="Clear" width="21" class="d-inline align-middle" /> icon, entered search parameters can be cleared.</li>
+      <li class="mouse-icon">To close the screen, use <i class="bi bi-x-lg text-danger"></i> icon.</li>
+      <li class="mouse-icon">By Clicking the <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> button we can create new BOM by entering all the mandatory fields displayed in the Add dialog</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-bill-of-materials-3.webp" alt="Bill of Materials 3" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Enter / Select the Unit from LOV.</li>
+      <li class="mouse-icon">Enter BOM Name</li>
+      <li class="mouse-icon">Enter the Effective from &amp; Effective to Date, It can be changed if needed.</li>
+      <li class="mouse-icon">Enter / Select the Item [Finished Good/Sub-Assembly] from LOV.</li>
+      <li class="mouse-icon">Based on the Item selected, Item Description is auto populated</li>
+      <li class="mouse-icon">Click on <img src="../assets/img/prod-28-1-icon-save.webp" alt="Save" width="20" class="d-inline align-middle" /> icon, new BOM header is created as shown below</li>
+      <li class="mouse-icon">After saving the record, navigate Routing Tab to update the routing details of Process, Type, Work Center, Consumption warehouse, Receipt warehouse, Planning Planner, Production Completion Planner, Bill of Resources [BOR] and BOM Details (Child Items).</li>
+    </ul>
+    <h2>Routing</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-4.webp" alt="Bill of Materials 4" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> to create</li>
+      <li class="mouse-icon">Enter the Oprn. No.</li>
+      <li class="mouse-icon">Enter / Select the Process from LOV. Type, Work Center, Cons W/H, Rcpt W/H are auto populated from the process master</li>
+      <li class="mouse-icon">Enter / Select the Work Center for the production process.</li>
+      <li class="mouse-icon">In Consumption Warehouse, Required materials for process will be stored.</li>
+      <li class="mouse-icon">After Process Completion, Semi-Finished Good will be moved to Receipt Warehouse with SFG type.</li>
+      <li class="mouse-icon">Click IR check box if Quality Inspection is required for a particular process.</li>
+      <li class="mouse-icon">Click TSA checkbox if Tool setting approval is required for that process.</li>
+      <li class="mouse-icon">Click on Details button which is inside the multi button to update the Consumption warehouse, Receipt warehouse</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-bill-of-materials-5.webp" alt="Bill of Materials 5" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Materials</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click on Material button to update the BOM Details</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-bill-of-materials-6.webp" alt="Bill of Materials 6" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> to create</li>
+      <li class="mouse-icon">Click on Material button to enter the material requirement for the process</li>
+      <li class="mouse-icon">Select the Item from LOV, Item description and UOM are auto populated</li>
+      <li class="mouse-icon">Enter the Required Qty</li>
+      <li class="mouse-icon">Sou. W/H is updated with default WH of the Item</li>
+      <li class="mouse-icon">Select the Child BOM Name in case if the consumption material has multiple BOM.</li>
+      <li class="mouse-icon">Click <img src="../assets/img/prod-28-1-icon-save.webp" alt="Save" width="20" class="d-inline align-middle" /> to save</li>
+    </ul>
+    <p>User can view the material requirements of all the process on <strong>Material</strong> Tab</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-7.webp" alt="Bill of Materials 7" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Bill of Resource (BOR)</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-8.webp" alt="Bill of Materials 8" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click BOR button to include the corresponding resources (Manpower, Machines&amp; Tools) for an individual process.</li>
+      <li class="mouse-icon">Select the Res. Type as Group or Resource. On selecting Group, all the resource group mapped to the process will be displayed.</li>
+      <li class="mouse-icon">On selecting the Resource, all the resources associated with the process resource group are displayed</li>
+      <li class="mouse-icon">Enter the Setup Hrs and Setup Mins</li>
+      <li class="mouse-icon">Enter the Cycle Time either in Hrs,Mins, Sec Per Unit or can be specified in Unit/Hr</li>
+      <li class="mouse-icon">Under BOR tab, Process wise resources mapped are displayed</li>
+    </ul>
+    <h2>Scrap / Byproduct</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-9.webp" alt="Bill of Materials 9" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">If required, enter the Scrap and By-Product in Scrap/Byproduct tab.</li>
+      <li class="mouse-icon">Select the Process in which the Scrap/BY Product will be generated</li>
+      <li class="mouse-icon">Select the Scrap Item from LOV, UOM and Scrap/By Product WH are auto populated</li>
+      <li class="mouse-icon">Enter the Qty./Weight. Choose the rejection type as Process Rejection or Runner Raiser.</li>
+      <li class="mouse-icon">Process Rejection - Rejection of material before starting the process.</li>
+      <li class="mouse-icon">Runner Raiser - Rejection during Process Completion.</li>
+    </ul>
+    <h2>Attachment</h2>
+    <p>This tab is used to attach Reference document related to <strong>BOM</strong>.</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-10.webp" alt="Bill of Materials 10" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Specify the Document Name.</li>
+      <li class="mouse-icon">Click the <i class="bi bi-folder2-open"></i> icon to browse and select the document.</li>
+      <li class="mouse-icon">Click the <i class="bi bi-x-lg text-danger"></i> icon to delete the attached document.</li>
+      <li class="mouse-icon">Click the <img src="../assets/img/prod-28-1-icon-download.webp" alt="Download" width="19" class="d-inline align-middle" /> icon to open the attached document</li>
+    </ul>
+    <h2>Bill of Materials (Tree)</h2>
+    <p>Click BOM tree button in the multi button which is in header to view the entire Items of <strong>BOM</strong> in Tree structure.</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-11.webp" alt="Bill of Materials 11" class="img-fluid shadow mb-3 cusBorImg" />
+    <p>Clcik the BOM Tree</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-12.webp" alt="Bill of Materials 12" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>BOM Correction</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-13.webp" alt="Bill of Materials 13" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click on correction button in Multi Buttopn tab to do modifications to the Primary Active BOM</li>
+      <li class="mouse-icon">Enter the Reference for correcting the BOM</li>
+      <li class="mouse-icon">Click on <img src="../assets/img/prod-28-1-icon-save.webp" alt="Save" width="20" class="d-inline align-middle" /> Button</li>
+      <li class="mouse-icon">Status of the Active BOM is changed to New</li>
+    </ul>
+    <h2>BOM Revision</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-14.webp" alt="Bill of Materials 14" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">To revise the existing BOM , click on Create revision button under Multi button tab</li>
+      <li class="mouse-icon">Enter the Eff. From and Eff. To date for revising the BOM</li>
+      <li class="mouse-icon">Enter the Reference</li>
+      <li class="mouse-icon">Once revision is created, revision number is incremented by 1 for the revised BOM.</li>
+    </ul>
+    <h2>Copy BOM</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-15.webp" alt="Bill of Materials 15" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">To copy the Existing BOM for a New Item, click on Copy BOM button under Other Details tab</li>
+      <li class="mouse-icon">Select the Unit</li>
+      <li class="mouse-icon">Select the Item to which the BOM must be copied</li>
+      <li class="mouse-icon">Enter the Eff. From and Eff. To date for copying the BOM</li>
+      <li class="mouse-icon">Select the RM required checkbox, if materials of the existing BOM should also be copied to the New BOM</li>
+      <li class="mouse-icon">Click on Ok button to copy the BOM</li>
+    </ul>
+    <h2>Work Flow History</h2>
+    <p>Workflow history displays the workflow hierarchy when and by whom it is entry completed. And to whom it is forwarded to, who approved it, along with date and time.</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-16.webp" alt="Bill of Materials 16" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>BOM Inactive</h2>
+    <p>Bill of Material can be deactivated only when the BOM Status is in <strong>Active</strong>.</p>
+    <img src="../assets/img/prod-28-1-bill-of-materials-17.webp" alt="Bill of Materials 17" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click inactivate button in Multi tab to deactivate the BOM.</li>
+    </ul>
+    <p>Note: Correction, Copy BOM, Create Rev., Inactive, Workflow history button will become active only for the BOM that are in Active State.</p>
+    <h2>BOM Material Details</h2>
+    <img src="../assets/img/prod-28-1-bill-of-materials-18.webp" alt="Bill of Materials 18" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">By Clicking the Line wise Multi button ,material details can be viewed.</li>
+      <li class="mouse-icon">Based on UOM conversion factor, material request is created for the quantity based on the Mat. Req. UOM</li>
+      <li class="mouse-icon">If required, enable Optional, Multiple, Phantom and Default checkbox.</li>
+      <li class="mouse-icon">If required, enable the SCO CNRcheckbox [Subcontract Consumption Not Required] during the subcontract order to avoid consumption of material while allocating the materials.</li>
+      <li class="mouse-icon">If required, enable the CNRcheckbox [Consumption Not Required] during the production in order to avoid consumption of material while allocating the materials.</li>
+      <li class="mouse-icon">After saving the record, Click post button to complete the BOM, the document will be forwarded to higher authority for approval.</li>
+      <li class="mouse-icon">After approval of BOM, Click the Primary check box to confirm the BOM for further production process.</li>
+    </ul>
+  </div>
+</div>

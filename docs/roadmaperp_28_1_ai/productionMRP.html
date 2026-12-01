@@ -1,0 +1,128 @@
+<div data-category="PP/ShopFloor" data-title="MRP" data-updated="November 30, 2026" data-contributors="RoadmapIT" data-breadcrumb="Home,PP/ShopFloor,MRP">
+  <div class="page-content">
+    <p>Material requirement planning is the schedule of materials required for manufacturing an item. It is to be planned on the basis of customer's requirement. To fulfill the customer's requirement we explode the BOM that will result in the following activities.</p>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Purchase of Raw Materials</li>
+      <li class="mouse-icon">Outside Processing / Sub-contracting Materials</li>
+      <li class="mouse-icon">Manufacturing / Inside Processing assemblies / Sub assemblies</li>
+    </ul>
+    <p>Using the Master production schedule and Demand, the Master requirement planning can be planned for the required quantity. The child Items are scheduled for the parent Item requirement. The order released can be calculated using the total lead time and also available capacity is calculated for that particular release date. The gross requirement of child Item can be calculated using the parent Item of order release. Demand and Supply are derived.</p>
+    <h5>Navigation path</h5>
+    <p class="fs-6">Production Planning &amp; Shop floor \Transaction\MRP</p>
+    <img src="../assets/img/prod-28-1-mrp-1.webp" alt="MRP 1" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Search screen displays the list of MRP with the relevant details and its status</li>
+      <li class="mouse-icon">Click on Search to filter all the records.</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-mrp-2.webp" alt="MRP 2" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">User can filter the respective documents by entering the search parameters at the header.</li>
+      <li class="mouse-icon">Using Search, system displays the results relevant to the search parameters entered.</li>
+      <li class="mouse-icon">On-click; the corresponding transaction record will be displayed.</li>
+      <li class="mouse-icon">Using <img src="../assets/img/prod-28-1-icon-clear.webp" alt="Clear" width="21" class="d-inline align-middle" /> icon, entered search parameters can be cleared.</li>
+      <li class="mouse-icon">To close the screen, use <i class="bi bi-x-lg text-danger"></i> icon.</li>
+      <li class="mouse-icon">By Clicking the <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> button we can create MRP by entering all the mandatory fields displayed in the Add dialog</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-mrp-3.webp" alt="MRP 3" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Enter the MRP Name</li>
+      <li class="mouse-icon">Enter the Safety Stk. Date</li>
+      <li class="mouse-icon">Select the Supply/Exception Type from LOV</li>
+      <li class="mouse-icon">Click on <img src="../assets/img/prod-28-1-icon-save.webp" alt="Save" width="20" class="d-inline align-middle" /> icon, new MRP header is created as shown below.</li>
+      <li class="mouse-icon">MRP No is generated automatically.</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-mrp-4.webp" alt="MRP 4" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Sources</h2>
+    <img src="../assets/img/prod-28-1-mrp-5.webp" alt="MRP 5" class="img-fluid shadow mb-3 cusBorImg" />
+    <p class="ms-4">For Loading Supply/Demand, need to link the Sources. Navigate the <strong>Sources</strong> tab,</p>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click the <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> button to create</li>
+      <li class="mouse-icon">Specify the Unit from LOV.</li>
+      <li class="mouse-icon">Enter the Cutoff date.</li>
+      <li class="mouse-icon">Click on MRP option button and check the corresponding checkbox for which demand has to be loaded.</li>
+    </ul>
+    <h2>Demand/Supply</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Select the Safety Stock check box for projecting the quantities based on availability of safety stocks in warehouse. [If required].</li>
+      <li class="mouse-icon">Select the Purchase order, Purchase request, Supplier schedule check box for projecting the quantities based on availability of pending Purchase/Supplier Schedule Request/Orders [If required].</li>
+      <li class="mouse-icon">Select the Prod. Order check box for projecting the quantities based on availability of pending Production Orders [If required].</li>
+      <li class="mouse-icon">Select the Stocks check box for projecting the quantities based on availability of stocks in warehouse [If required].</li>
+      <li class="mouse-icon">Select the Sub Invoice Stock box for projecting the quantities based on availability of stocks in Customer warehouse [If required].</li>
+      <li class="mouse-icon">After linking the Sources, Click Load Supply/Demand button, demand quantities from Forecast, Sales, Customer Schedule &amp; Manual Demand are loaded based on the availability of relevant document. Stocks &amp; safety stocks are loaded based on availability of stocks quantities in warehouse.</li>
+      <li class="mouse-icon">After loading the Demand, Navigate to Demand tab to view the sales Orders and customer schedules</li>
+      <li class="mouse-icon">You can select the schedule line for which MRP need to be generated (If required).</li>
+      <li class="mouse-icon">Click Run MRP, MRP calculated results for both manufacturing &amp; purchase plan. i.e., actual start dates (both planned &amp; ordered) of the procurement and manufacturing activities based on the lead time.</li>
+      <li class="mouse-icon">Click Post button for entry completing the document.</li>
+      <li class="mouse-icon">Click Release button to release the manufacturing &amp; purchase plan.</li>
+      <li class="mouse-icon">After entry complete &amp; approval, the document is inserted in MRP Release screen for releasing the procurement of Production Order, Production Plan, Purchase/Subcontract based on the MRP release option in item master.</li>
+    </ul>
+    <h2>Load Demand</h2>
+    <img src="../assets/img/prod-28-1-mrp-6.webp" alt="MRP 6" class="img-fluid shadow mb-3 cusBorImg" />
+    <p>After loading the details of Supply/Demand, Navigate the <strong>Demand &gt; Summary</strong> tab, it’s displaying the details of FG Items with Required Date (schedule) and Required Quantities from Forecast, Sales, Customer Schedule and Manual Demand.</p>
+    <h2>Forecast Type</h2>
+    <p class="ms-4">Demand loaded based on <strong>Forecast</strong> to calculate the number of quantities with scheduled details loaded from the Forecast.</p>
+    <h2>Sales Type</h2>
+    <p class="ms-4">Demand loaded based on Sales Orders are displayed as shown.</p>
+    <h2>Customer Schedule Type</h2>
+    <p>Demand loaded against Customer schedule is displayed with its corresponding type.</p>
+    <h2>Manual Demand</h2>
+    <p>Navigate <strong>Manual Demand</strong> tab to run the MRP against the Manual demand.</p>
+    <img src="../assets/img/prod-28-1-mrp-7.webp" alt="MRP 7" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click the <img src="../assets/img/prod-28-1-icon-add.webp" alt="Add" width="18" class="d-inline align-middle" /> button to create</li>
+      <li class="mouse-icon">Select the Unit</li>
+      <li class="mouse-icon">Select the Demand Type from LOV</li>
+      <li class="mouse-icon">Select the Item from LOV</li>
+      <li class="mouse-icon">Enter the Req. Date</li>
+      <li class="mouse-icon">Enter the Rqrd. Qty.</li>
+      <li class="mouse-icon">Click on Load Manual Demand button to load the material requirements against the manual demand</li>
+    </ul>
+    <h2>Supply</h2>
+    <img src="../assets/img/prod-28-1-mrp-8.webp" alt="MRP 8" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">If pending Stocks, Purchase/Supplier Schedule request, Production/Subcontract are to be considered to run the demand, enable the corresponding checkboxes in the source tab.</li>
+      <li class="mouse-icon">Click on Load Supply button</li>
+      <li class="mouse-icon">Navigate the Supply tab, the projection of required quantities available from Stocks, Supplier Schedule, Purchase Request, WIP, and Purchase Order is calculated.</li>
+      <li class="mouse-icon">Accordingly the material requirement is calculated</li>
+    </ul>
+    <h2>BOM/SOB</h2>
+    <img src="../assets/img/prod-28-1-mrp-9.webp" alt="MRP 9" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Once Click on BOM /SOM button view the BOM &amp; SOB details.</li>
+      <li class="mouse-icon">Navigate BOM tab, filter with the Parent Item/Rev. and execute; now we can refer child items of specified parent item.</li>
+      <li class="mouse-icon">Navigate SOB tab, it will display the child items which is mapped with SOB</li>
+    </ul>
+    <h2>Run MRP</h2>
+    <h2>Results</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">After loading the Demand, Click <strong>Run MRP,</strong> MRP calculate the results for both manufacturing &amp; purchase plan. i.e., actual start dates (both planned &amp; ordered) of the procurement and manufacturing activities based on the lead time.</li>
+      <li class="mouse-icon">After running the <strong>MRP</strong>, Navigate to <strong>Details</strong> tab to view the MRP calculated results for both manufacturing &amp; purchase plan. i.e., actual start dates (both planned &amp; ordered) of the procurement and manufacturing activities based on the lead time.</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-mrp-10.webp" alt="MRP 10" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Planned Order Release</h2>
+    <img src="../assets/img/prod-28-1-mrp-11.webp" alt="MRP 11" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">After running the MRP, Navigate Planned Release tab to view the MRP calculated results for both manufacturing &amp; purchase plan i.e., actual start dates (both planned &amp; ordered) of the procurement and manufacturing activities based on the lead time.</li>
+      <li class="mouse-icon">Ord. Type is mentioned as PO – purchase Items and MFG – manufacturing Items</li>
+    </ul>
+    <h2>Summary</h2>
+    <p>Navigate <strong>Summary</strong> tab to view the summarized MRP calculated details for both manufacturing &amp; procurement items.</p>
+    <img src="../assets/img/prod-28-1-mrp-12.webp" alt="MRP 12" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Exception</h2>
+    <img src="../assets/img/prod-28-1-mrp-13.webp" alt="MRP 13" class="img-fluid shadow mb-3 cusBorImg" />
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">If BOM or SOB not exists, Navigate to Exceptions tab to view all types of exceptions from BOM, SOB &amp; Contract/Open PO if BOM or SOB is not exists.</li>
+    </ul>
+    <h2>Reports</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">To generate the reports, Click on the corresponding buttons under the Reports tab, report is generated in PDF or in Excel based on the link given.</li>
+    </ul>
+    <img src="../assets/img/prod-28-1-mrp-14.webp" alt="MRP 14" class="img-fluid shadow mb-3 cusBorImg" />
+    <h2>Release MRP</h2>
+    <ul style="list-style-type: none; align-content: center">
+      <li class="mouse-icon">Click post button, the document will be forwarded to higher authority for approval.</li>
+      <li class="mouse-icon">Click Release button to release the Production Orders and Purchase Request simultaneously.</li>
+      <li class="mouse-icon">Status of the MRP document is changed to Released</li>
+    </ul>
+  </div>
+</div>

@@ -614,6 +614,13 @@
         "href": "/roadmaperp_28_1_ai/crm/enquiry-stage"
       },
       {
+        "name": "Regret reason",
+        "slug": "regret-reason",
+        "id": "crmRegretReason",
+        "path": "crm/regret-reason",
+        "href": "/roadmaperp_28_1_ai/crm/regret-reason"
+      },
+      {
         "name": "Group",
         "slug": "group",
         "id": "crmGroup",
@@ -649,11 +656,32 @@
         "href": "/roadmaperp_28_1_ai/crm/attribute-notes"
       },
       {
+        "name": "Templates",
+        "slug": "templates",
+        "id": "crmTemplates",
+        "path": "crm/templates",
+        "href": "/roadmaperp_28_1_ai/crm/templates"
+      },
+      {
         "name": "Cost Estimation Expense Heads",
         "slug": "cost-estimation-expense-heads",
         "id": "crmCostEstimationExpenseHeads",
         "path": "crm/cost-estimation-expense-heads",
         "href": "/roadmaperp_28_1_ai/crm/cost-estimation-expense-heads"
+      },
+      {
+        "name": "Daily Activity",
+        "slug": "daily-activity",
+        "id": "crmDailyActivity",
+        "path": "crm/daily-activity",
+        "href": "/roadmaperp_28_1_ai/crm/daily-activity"
+      },
+      {
+        "name": "Complaints",
+        "slug": "complaints",
+        "id": "crmComplaints",
+        "path": "crm/complaints",
+        "href": "/roadmaperp_28_1_ai/crm/complaints"
       },
       {
         "name": "Campaigns",
@@ -703,6 +731,27 @@
         "id": "crmPendingQuotation",
         "path": "crm/pending-quotation",
         "href": "/roadmaperp_28_1_ai/crm/pending-quotation"
+      },
+      {
+        "name": "Labor Quotation",
+        "slug": "labor-quotation",
+        "id": "crmLaborQuotation",
+        "path": "crm/labor-quotation",
+        "href": "/roadmaperp_28_1_ai/crm/labor-quotation"
+      },
+      {
+        "name": "Pending labor Quotation",
+        "slug": "pending-labor-quotation",
+        "id": "crmPendingLaborQuotation",
+        "path": "crm/pending-labor-quotation",
+        "href": "/roadmaperp_28_1_ai/crm/pending-labor-quotation"
+      },
+      {
+        "name": "Customer Complaint",
+        "slug": "customer-complaint",
+        "id": "crmCustomerComplaint",
+        "path": "crm/customer-complaint",
+        "href": "/roadmaperp_28_1_ai/crm/customer-complaint"
       }
     ]
   },
@@ -894,11 +943,382 @@
     "icon": "bi bi-cpu-fill",
     "items": [
       {
-        "name": "Overview",
-        "slug": "overview",
-        "id": "rComingSoon",
-        "path": "pp-shopfloor/overview",
-        "href": "/roadmaperp_28_1_ai/pp-shopfloor/overview"
+        "name": "Appl.Ctrl. (Production Planning)",
+        "slug": "appl-ctrl-production-planning",
+        "id": "productionApplCtrlProductionPlanning",
+        "path": "pp-shopfloor/appl-ctrl-production-planning",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/appl-ctrl-production-planning"
+      },
+      {
+        "name": "Appl.Ctrl.-MRP",
+        "slug": "appl-ctrl-mrp",
+        "id": "productionApplCtrlMRP",
+        "path": "pp-shopfloor/appl-ctrl-mrp",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/appl-ctrl-mrp"
+      },
+      {
+        "name": "Work Day Calendar (Prod.)",
+        "slug": "work-day-calendar",
+        "id": "productionWorkDayCalendar",
+        "path": "pp-shopfloor/work-day-calendar",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/work-day-calendar"
+      },
+      {
+        "name": "Work Center",
+        "slug": "work-center",
+        "id": "productionWorkCenter",
+        "path": "pp-shopfloor/work-center",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/work-center"
+      },
+      {
+        "name": "Process",
+        "slug": "process",
+        "id": "productionProcess",
+        "path": "pp-shopfloor/process",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/process"
+      },
+      {
+        "name": "Process Unit Association",
+        "slug": "process-unit-association",
+        "id": "productionProcessUnitAssociation",
+        "path": "pp-shopfloor/process-unit-association",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/process-unit-association"
+      },
+      {
+        "name": "Proc.Rubber. Asso",
+        "slug": "proc-rubber-asso",
+        "id": "productionProcRubberAsso",
+        "path": "pp-shopfloor/proc-rubber-asso",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/proc-rubber-asso"
+      },
+      {
+        "name": "Work Shifts",
+        "slug": "work-shifts",
+        "id": "productionWorkShifts",
+        "path": "pp-shopfloor/work-shifts",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/work-shifts"
+      },
+      {
+        "name": "Manual demand Type",
+        "slug": "manual-demand-type",
+        "id": "productionManualDemandType",
+        "path": "pp-shopfloor/manual-demand-type",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/manual-demand-type"
+      },
+      {
+        "name": "Tool Attribute",
+        "slug": "tool-attribute",
+        "id": "productionToolAttribute",
+        "path": "pp-shopfloor/tool-attribute",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-attribute"
+      },
+      {
+        "name": "Idle Time",
+        "slug": "idle-time",
+        "id": "productionIdleTime",
+        "path": "pp-shopfloor/idle-time",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/idle-time"
+      },
+      {
+        "name": "Work Hour Code",
+        "slug": "work-hour-code",
+        "id": "productionWorkHourCode",
+        "path": "pp-shopfloor/work-hour-code",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/work-hour-code"
+      },
+      {
+        "name": "Lot Rule",
+        "slug": "lot-rule",
+        "id": "productionLotRule",
+        "path": "pp-shopfloor/lot-rule",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/lot-rule"
+      },
+      {
+        "name": "Colors",
+        "slug": "colors",
+        "id": "productionColors",
+        "path": "pp-shopfloor/colors",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/colors"
+      },
+      {
+        "name": "Manpower",
+        "slug": "manpower",
+        "id": "productionManpower",
+        "path": "pp-shopfloor/manpower",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/manpower"
+      },
+      {
+        "name": "Machines",
+        "slug": "machines",
+        "id": "productionMachines",
+        "path": "pp-shopfloor/machines",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machines"
+      },
+      {
+        "name": "Machine Parameter",
+        "slug": "machine-parameter",
+        "id": "productionMachineParameter",
+        "path": "pp-shopfloor/machine-parameter",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machine-parameter"
+      },
+      {
+        "name": "Machine Parameter Association",
+        "slug": "machine-parameter-association",
+        "id": "productionMachineParameterAssociation",
+        "path": "pp-shopfloor/machine-parameter-association",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machine-parameter-association"
+      },
+      {
+        "name": "Machine Operators",
+        "slug": "machine-operators",
+        "id": "productionMachineOperators",
+        "path": "pp-shopfloor/machine-operators",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machine-operators"
+      },
+      {
+        "name": "Overhead",
+        "slug": "overhead",
+        "id": "productionOverhead",
+        "path": "pp-shopfloor/overhead",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/overhead"
+      },
+      {
+        "name": "Overhead Rates - Item",
+        "slug": "overhead-rates-item",
+        "id": "productionOverheadRatesItem",
+        "path": "pp-shopfloor/overhead-rates-item",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/overhead-rates-item"
+      },
+      {
+        "name": "Overhead Rates – Process",
+        "slug": "overhead-rates-process",
+        "id": "productionOverheadRatesProcess",
+        "path": "pp-shopfloor/overhead-rates-process",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/overhead-rates-process"
+      },
+      {
+        "name": "Production Overhead Cost",
+        "slug": "production-overhead-cost",
+        "id": "productionProductionOverheadCost",
+        "path": "pp-shopfloor/production-overhead-cost",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-overhead-cost"
+      },
+      {
+        "name": "Machines- Shift Asso",
+        "slug": "machines-shift-asso",
+        "id": "productionMachinesShiftAsso",
+        "path": "pp-shopfloor/machines-shift-asso",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machines-shift-asso"
+      },
+      {
+        "name": "Bill of Materials",
+        "slug": "bill-of-materials",
+        "id": "productionBillOfMaterials",
+        "path": "pp-shopfloor/bill-of-materials",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/bill-of-materials"
+      },
+      {
+        "name": "Sales Forecasting",
+        "slug": "sales-forecasting",
+        "id": "productionSalesForecasting",
+        "path": "pp-shopfloor/sales-forecasting",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/sales-forecasting"
+      },
+      {
+        "name": "MRP",
+        "slug": "mrp",
+        "id": "productionMRP",
+        "path": "pp-shopfloor/mrp",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/mrp"
+      },
+      {
+        "name": "Production Plan",
+        "slug": "production-plan",
+        "id": "productionProductionPlan",
+        "path": "pp-shopfloor/production-plan",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-plan"
+      },
+      {
+        "name": "Production Order",
+        "slug": "production-order",
+        "id": "productionProductionOrder",
+        "path": "pp-shopfloor/production-order",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-order"
+      },
+      {
+        "name": "Production Order Bulk Release",
+        "slug": "production-order-bulk-release",
+        "id": "productionProductionOrderBulkRelease",
+        "path": "pp-shopfloor/production-order-bulk-release",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-order-bulk-release"
+      },
+      {
+        "name": "Resource Scheduling",
+        "slug": "resource-scheduling",
+        "id": "productionResourceScheduling",
+        "path": "pp-shopfloor/resource-scheduling",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/resource-scheduling"
+      },
+      {
+        "name": "Firm Resource Scheduling",
+        "slug": "firm-resource-scheduling",
+        "id": "productionFirmResourceScheduling",
+        "path": "pp-shopfloor/firm-resource-scheduling",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/firm-resource-scheduling"
+      },
+      {
+        "name": "Sub Assembly Production order",
+        "slug": "sub-assembly-production-order",
+        "id": "productionSubAssemblyProductionOrder",
+        "path": "pp-shopfloor/sub-assembly-production-order",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/sub-assembly-production-order"
+      },
+      {
+        "name": "Production order Amendment",
+        "slug": "production-order-amendment",
+        "id": "productionProductionOrderAmendment",
+        "path": "pp-shopfloor/production-order-amendment",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-order-amendment"
+      },
+      {
+        "name": "Production Order Close short",
+        "slug": "production-order-close-short",
+        "id": "productionProductionOrderCloseShort",
+        "path": "pp-shopfloor/production-order-close-short",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-order-close-short"
+      },
+      {
+        "name": "Production Completion Entry",
+        "slug": "production-completion-entry",
+        "id": "productionProductionCompletionEntry",
+        "path": "pp-shopfloor/production-completion-entry",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/production-completion-entry"
+      },
+      {
+        "name": "Prod.Comp.Entry (Single Process)",
+        "slug": "prod-comp-entry-single-process",
+        "id": "productionProdCompEntrySingleProcess",
+        "path": "pp-shopfloor/prod-comp-entry-single-process",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/prod-comp-entry-single-process"
+      },
+      {
+        "name": "Prod.Comp.Entry (Multi Process)",
+        "slug": "prod-comp-entry-multi-process",
+        "id": "productionProdCompEntryMultiProcess",
+        "path": "pp-shopfloor/prod-comp-entry-multi-process",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/prod-comp-entry-multi-process"
+      },
+      {
+        "name": "Prod.Comp.Entry (Serial wise Process)",
+        "slug": "prod-comp-entry-serial-wise-process",
+        "id": "productionProdCompEntrySerialWiseProcess",
+        "path": "pp-shopfloor/prod-comp-entry-serial-wise-process",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/prod-comp-entry-serial-wise-process"
+      },
+      {
+        "name": "Prod.Comp.Entry (Machine & Shift wise )",
+        "slug": "prod-comp-entry-machine-shift-wise",
+        "id": "productionProdCompEntryMachineShiftWise",
+        "path": "pp-shopfloor/prod-comp-entry-machine-shift-wise",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/prod-comp-entry-machine-shift-wise"
+      },
+      {
+        "name": "FG Packing Norms",
+        "slug": "fg-packing-norms",
+        "id": "productionFGPackingNorms",
+        "path": "pp-shopfloor/fg-packing-norms",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/fg-packing-norms"
+      },
+      {
+        "name": "FG Packing",
+        "slug": "fg-packing",
+        "id": "productionFGPacking",
+        "path": "pp-shopfloor/fg-packing",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/fg-packing"
+      },
+      {
+        "name": "Rework Order",
+        "slug": "rework-order",
+        "id": "productionReworkOrder",
+        "path": "pp-shopfloor/rework-order",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/rework-order"
+      },
+      {
+        "name": "Rework Order Completion",
+        "slug": "rework-order-completion",
+        "id": "productionReworkOrderCompletion",
+        "path": "pp-shopfloor/rework-order-completion",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/rework-order-completion"
+      },
+      {
+        "name": "Tools",
+        "slug": "tools",
+        "id": "productionTools",
+        "path": "pp-shopfloor/tools",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tools"
+      },
+      {
+        "name": "Machine tool setup",
+        "slug": "machine-tool-setup",
+        "id": "productionMachineToolSetup",
+        "path": "pp-shopfloor/machine-tool-setup",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machine-tool-setup"
+      },
+      {
+        "name": "Project Plan",
+        "slug": "project-plan",
+        "id": "productionProjectPlan",
+        "path": "pp-shopfloor/project-plan",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/project-plan"
+      },
+      {
+        "name": "Tool Request",
+        "slug": "tool-request",
+        "id": "productionToolRequest",
+        "path": "pp-shopfloor/tool-request",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-request"
+      },
+      {
+        "name": "Tool Issue or Return",
+        "slug": "tool-issue-or-return",
+        "id": "productionToolIssueOrReturn",
+        "path": "pp-shopfloor/tool-issue-or-return",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-issue-or-return"
+      },
+      {
+        "name": "Machine Shift Assignment",
+        "slug": "machine-shift-assignment",
+        "id": "productionMachineShiftAssignment",
+        "path": "pp-shopfloor/machine-shift-assignment",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/machine-shift-assignment"
+      },
+      {
+        "name": "Tool Maint W.O",
+        "slug": "tool-maint-wo",
+        "id": "productionToolMaintWO",
+        "path": "pp-shopfloor/tool-maint-wo",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-maint-wo"
+      },
+      {
+        "name": "Tool Development Work Order",
+        "slug": "tool-development-work-order",
+        "id": "productionToolDevelopmentWorkOrder",
+        "path": "pp-shopfloor/tool-development-work-order",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-development-work-order"
+      },
+      {
+        "name": "Tool Design BOM",
+        "slug": "tool-design-bom",
+        "id": "productionToolDesignBOM",
+        "path": "pp-shopfloor/tool-design-bom",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/tool-design-bom"
+      },
+      {
+        "name": "Work Order Time Card",
+        "slug": "work-order-time-card",
+        "id": "productionWorkOrderTimeCard",
+        "path": "pp-shopfloor/work-order-time-card",
+        "href": "/roadmaperp_28_1_ai/pp-shopfloor/work-order-time-card"
       }
     ]
   },
@@ -955,6 +1375,13 @@
         "id": "plantMaintenanceIncharge",
         "path": "plant-maintenance/maintenance-in-charge",
         "href": "/roadmaperp_28_1_ai/plant-maintenance/maintenance-in-charge"
+      },
+      {
+        "name": "Genset Parameter",
+        "slug": "genset-parameter",
+        "id": "plantMaintenanceGensetParameter",
+        "path": "plant-maintenance/genset-parameter",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/genset-parameter"
       },
       {
         "name": "Tasks Type",
@@ -1055,6 +1482,13 @@
         "href": "/roadmaperp_28_1_ai/plant-maintenance/make"
       },
       {
+        "name": "Power Generation",
+        "slug": "power-generation",
+        "id": "plantMaintenancePowerGeneration",
+        "path": "plant-maintenance/power-generation",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/power-generation"
+      },
+      {
         "name": "Equipments",
         "slug": "equipments",
         "id": "plantMaintenanceEquipments",
@@ -1116,6 +1550,34 @@
         "id": "plantMaintenanceEquipmentHandOver",
         "path": "plant-maintenance/equipment-hand-over",
         "href": "/roadmaperp_28_1_ai/plant-maintenance/equipment-hand-over"
+      },
+      {
+        "name": "Genset Usage",
+        "slug": "genset-usage",
+        "id": "plantMaintenanceGensetUsage",
+        "path": "plant-maintenance/genset-usage",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/genset-usage"
+      },
+      {
+        "name": "EB Reading",
+        "slug": "eb-reading",
+        "id": "plantMaintenanceEBReading",
+        "path": "plant-maintenance/eb-reading",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/eb-reading"
+      },
+      {
+        "name": "Borewell Water Reading",
+        "slug": "borewell-water-reading",
+        "id": "plantMaintenanceBorewellWaterReading",
+        "path": "plant-maintenance/borewell-water-reading",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/borewell-water-reading"
+      },
+      {
+        "name": "Accident Information",
+        "slug": "accident-information",
+        "id": "plantMaintenanceAccidentInformation",
+        "path": "plant-maintenance/accident-information",
+        "href": "/roadmaperp_28_1_ai/plant-maintenance/accident-information"
       }
     ]
   },
